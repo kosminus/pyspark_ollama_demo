@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual envs
+.venv/
+venv/
+env/
+ENV/
+
+# Editors/OS
+.DS_Store
+.idea/
+.vscode/
+
+# Environment files
+.env
+.env.*
+*.env
+
+# Spark/Parquet outputs
+banking_transactions_input.parquet/
+fraud_analysis_results.parquet/
+spark-warehouse/
+metastore_db/
+derby.log
+*.crc
+
+# Artifacts
+artifacts/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+

@@ -1,0 +1,4 @@
+pyspark
+langchain-ollama
+langchain-classic
+
